@@ -6,7 +6,7 @@ import pandas as pd
 import streamlit as st
 
 st.set_page_config(
-    page_title="Sri Lanka Digital Services — Complaint & Sentiment Triage",
+    page_title="Sri Lanka Digital Services: Complaint & Sentiment Triage",
     page_icon="🇱🇰",
     layout="wide",
 )
@@ -132,7 +132,7 @@ def load_artifact(path: str):
 # ------------------------------------------------------------------
 # Main UI Header & Model Loading
 # ------------------------------------------------------------------
-st.title("Sri Lankan Digital Services — Customer Complaint & Sentiment Triage")
+st.title("Sri Lankan Digital Services: Customer Complaint & Sentiment Triage")
 st.markdown(
     "Analyze customer reviews and support messages across **Sri Lankan Telecom, Banking, Transport, and Utility apps** "
     "in **English, Singlish, and Sinhala** to detect complaints, estimate satisfaction scores, and prioritize support responses."
